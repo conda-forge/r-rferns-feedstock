@@ -3,7 +3,7 @@
 
 package:
   name: r-rferns
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d55e69d6287d84abb2cf7296718767ce390c6a7720f7276d3c72daf705780bc9
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
